@@ -11,4 +11,4 @@ my own projects.
 monolith, microservices, service mesh and serverless →
 [cloud-native-architecture-benchmark](https://github.com/Karikaranvetti/cloud-native-architecture-benchmark)
 
-**Find me:** [LinkedIn](https://www.linkedin.com/in/karikaran-vettrivel-3919391b2)
+**Find me:** [LinkedIn](https://www.linkedin.com/in/karikaranvetti)
